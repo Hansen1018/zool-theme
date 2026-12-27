@@ -2,6 +2,7 @@
 // Packs the built themes into release/:
 //   zool-komari-v<version>.zip  → upload in Komari admin (Settings → Theme), or unzip into data/theme/zool-theme/
 //   zool-nezha-v<version>.zip   → unzip and mount over a Nezha template directory (see docs/install-nezha.md)
+//   dist.zip                    → Nezha v2.6+ Frontend Management release asset: the Nezha build under dist/
 // Run `pnpm build` first.
 import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
@@ -66,9 +67,15 @@ assertBuilt(nezhaDist)
 const n = join(stage, 'nezha')
 cpSync(nezhaDist, join(n, 'zool-dist'), { recursive: true })
 
+// Nezha v2.6+ installs a frontend straight from a release: its `dist.zip` must contain
+// only paths beneath dist/ and a non-empty dist/index.html.
+const d = join(stage, 'distzip')
+cpSync(nezhaDist, join(d, 'dist'), { recursive: true })
+
 const results = [
   zip(k, `zool-komari-v${pkg.version}.zip`, readdirSync(k)),
   zip(n, `zool-nezha-v${pkg.version}.zip`, ['zool-dist']),
+  zip(d, 'dist.zip', ['dist']),
 ]
 writeFileSync(join(out, 'SHA256SUMS'), results.map((r) => `${r.sha}  ${r.name}`).join('\n') + '\n')
 rmSync(stage, { recursive: true, force: true })

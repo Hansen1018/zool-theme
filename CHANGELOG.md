@@ -1,10 +1,19 @@
 # Changelog
 
-## Unreleased
+## 1.1.0 — 2026-12-27
+
+**Hansen 加强版** — the Hansen-enhanced edition of the ZOOL theme, based on 1.0.0.
 
 - **Nezha online history.** Node pages gain the official online module: online rate, total online
   and offline time, last active, a 00:00–24:00 daily timeline, and online/offline periods, with
-  1/7/30-day windows (1 day for guests). Older Nezha panels simply hide it.
+  1/7/30-day windows (1 day for guests). Older Nezha panels simply hide it. It sits in the Charts
+  module as the Online tab, next to Load and Latency.
+- **Nezha v2 monitor names.** The latency rows read Nezha v2's `monitor_id` / `monitor_name`
+  fields (falling back to the v1 `service_id` / `service_name`), so every row keeps its name
+  and its own points instead of collapsing into one series.
+- **Release artifacts.** Releases also attach `dist.zip`, the Nezha v2.6+ Frontend Management
+  archive: the Nezha build under `dist/` with a non-empty `dist/index.html`. The Komari and
+  Nezha install zips are unchanged.
 
 ## 1.0.0 — 2026-09-17
 

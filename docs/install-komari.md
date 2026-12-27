@@ -4,7 +4,7 @@ ZOOL works with Komari 1.4 and later (tested on 1.5.0).
 
 ## From the admin panel
 
-1. Download `zool-komari-v1.0.0.zip` from the releases page.
+1. Download `zool-komari-v1.1.0.zip` from the releases page.
 2. Open **Settings → Theme** in the Komari admin panel and upload the zip.
 3. Select **ZOOL**. The theme's own settings appear on the same page.
 
@@ -17,7 +17,7 @@ field of `komari-theme.json` (`zool-theme`), and the directory name must match i
 ```bash
 # on the Komari host: the directory mounted at /app/data
 DATA=/path/to/komari/data
-unzip zool-komari-v1.0.0.zip -d "$DATA"/theme/zool-theme
+unzip zool-komari-v1.1.0.zip -d "$DATA"/theme/zool-theme
 ```
 
 Then select **ZOOL** under Settings → Theme in the admin panel.
@@ -59,7 +59,7 @@ the SPA fallback — a request for a hashed asset that no longer exists returns 
 blank page. Copying over the directory keeps the old hashed files around for visitors mid-session:
 
 ```bash
-unzip -o zool-komari-v1.0.0.zip -d /tmp/zool
+unzip -o zool-komari-v1.1.0.zip -d /tmp/zool
 DATA=/path/to/komari/data
 sudo cp -r /tmp/zool/. "$DATA"/theme/zool-theme/
 sudo docker restart komari

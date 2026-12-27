@@ -12,6 +12,10 @@
 </p>
 
 <p align="center">
+  <strong>Hansen 加强版</strong> · 基于 ZOOL 1.0.0 的 Hansen 增强版
+</p>
+
+<p align="center">
   <a href="https://github.com/foru17/zool-theme/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/foru17/zool-theme?style=flat-square&color=191B1A&label=release" /></a>
   <a href="https://github.com/foru17/zool-theme/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/foru17/zool-theme/total?style=flat-square&color=191B1A" /></a>
   <a href="https://github.com/foru17/zool-theme/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/foru17/zool-theme?style=flat-square&color=191B1A" /></a>
@@ -48,8 +52,8 @@
 
 ## 手动安装
 
-从 [Releases](https://github.com/foru17/zool-theme/releases/latest) 下载 `zool-komari-v1.0.0.zip`
-或 `zool-nezha-v1.0.0.zip`。
+从 [Releases](https://github.com/foru17/zool-theme/releases/latest) 下载 `zool-komari-v1.1.0.zip`
+或 `zool-nezha-v1.1.0.zip`。
 
 **Komari** —— 管理后台 → 设置 → 主题 → 上传 zip → 选择 **ZOOL**。
 命令行安装与升级见 [docs/install-komari.md](docs/install-komari.md)。
@@ -65,6 +69,9 @@ services:
 ```
 
 然后执行 `docker compose up -d`。配置项与回滚见 [docs/install-nezha.md](docs/install-nezha.md)。
+
+每个 Release 也会附带 `dist.zip`，供 Nezha v2.6+ 内置的「前端管理」使用：Nezha 构建
+位于 `dist/`，内含非空的 `dist/index.html`。
 
 ## 你会得到
 

@@ -12,6 +12,10 @@
 </p>
 
 <p align="center">
+  <strong>Hansen 加强版</strong> · the Hansen-enhanced edition of ZOOL, based on 1.0.0
+</p>
+
+<p align="center">
   <a href="https://github.com/foru17/zool-theme/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/foru17/zool-theme?style=flat-square&color=191B1A&label=release" /></a>
   <a href="https://github.com/foru17/zool-theme/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/foru17/zool-theme/total?style=flat-square&color=191B1A" /></a>
   <a href="https://github.com/foru17/zool-theme/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/foru17/zool-theme?style=flat-square&color=191B1A" /></a>
@@ -49,7 +53,7 @@ around, copy [`skills/zool-install`](skills/zool-install) into `~/.claude/skills
 
 ## Install by hand
 
-Download `zool-komari-v1.0.0.zip` or `zool-nezha-v1.0.0.zip` from
+Download `zool-komari-v1.1.0.zip` or `zool-nezha-v1.1.0.zip` from
 [Releases](https://github.com/foru17/zool-theme/releases/latest).
 
 **Komari** — Admin panel → Settings → Theme → upload the zip → select **ZOOL**.
@@ -67,6 +71,9 @@ services:
 ```
 
 Then `docker compose up -d`. Options and rollback: [docs/install-nezha.md](docs/install-nezha.md).
+
+Every release also attaches `dist.zip`, the frontend archive for Nezha v2.6+ Frontend
+Management: the Nezha build under `dist/` with a non-empty `dist/index.html`.
 
 ## What you get
 

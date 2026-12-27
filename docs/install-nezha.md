@@ -12,9 +12,17 @@ frontend without rebuilding Nezha, and the admin panel keeps accepting the templ
 
 Nezha only serves the frontend for `/` and `/server/:id`, which is exactly what the theme uses.
 
+## Nezha v2.6+ Frontend Management
+
+Administrators on Nezha v2.6 or newer can install the user frontend from the dashboard itself:
+**设置 → 前端管理 → 用户前端**, enter `https://github.com/Hansen1018/zool-theme`, read the
+releases, install a version and activate it. This uses the release's `dist.zip` asset: all of
+its entries are under `dist/` and `dist/index.html` is non-empty. The same archive works for
+a manual install — unzip it and use its `dist/` directory as the template directory.
+
 ## Docker Compose
 
-1. Download `zool-nezha-v1.0.0.zip` and unzip it next to your `docker-compose.yaml`. You get a `zool-dist/` folder; `zool-dist` remains the directory name for ZOOL.
+1. Download `zool-nezha-v1.1.0.zip` and unzip it next to your `docker-compose.yaml`. You get a `zool-dist/` folder; `zool-dist` remains the directory name for ZOOL.
 2. Check which template is active:
 
    ```bash
@@ -94,7 +102,7 @@ after repeated failures; the dialog says so.
   Leaving the old hashed files in place costs a few hundred KB and lets those visitors finish their session.
   Sweep them the next time you upgrade.
   ```bash
-  unzip -o zool-nezha-v1.0.0.zip -d /tmp/zool && cp -r /tmp/zool/zool-dist/. ./zool-dist/
+  unzip -o zool-nezha-v1.1.0.zip -d /tmp/zool && cp -r /tmp/zool/zool-dist/. ./zool-dist/
   ```
   No restart is needed unless you change the mount.
 - Rollback: remove the volume line and `docker compose up -d`. The built-in template comes back.
